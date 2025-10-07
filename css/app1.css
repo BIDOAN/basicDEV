@@ -1,0 +1,82 @@
+/* ---------------------------------
+   CSS SECTION: Table Styling
+   --------------------------------- */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 30px;
+  background-color: #e9eff6;
+  color: #333;
+}
+
+#demo {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #007bff;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Button Styling */
+button {
+  display: block;
+  margin: 0 auto 20px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Table Formatting */
+#json-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Styling */
+#json-table th {
+  background-color: #007bff;
+  color: white;
+  padding: 14px 10px;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+/* Data Row Styling */
+#json-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Hover Effect */
+#json-table tbody tr:hover {
+  background-color: #f1f7fe;
+  cursor: default;
+}
+
+/* Alternate Row Colors */
+#json-table tbody tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
+
+/* Center-align Price and Year columns */
+#json-table td:nth-child(5),
+#json-table td:nth-child(6) {
+  text-align: center;
+}

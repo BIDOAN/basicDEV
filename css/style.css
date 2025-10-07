@@ -1,0 +1,95 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 30px 15px;
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.tumi-logo-container {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.tumi-logo-img {
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 5px;
+}
+.tumi-logo {
+  font-size: 0;
+  margin-bottom: 10px;
+}
+
+.exclusives-club {
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-top: 5px;
+  color: #333;
+}
+
+.card-image-wrapper {
+  background-color: #808080;
+  height: 350px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card-image-wrapper .card-image {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+.card-image {
+  width: 570px;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+.form-label-custom {
+  font-weight: 500;
+  font-size: 14px;
+  color: #333;
+}
+.form-select {
+  max-height: 200px;
+}
+
+select.form-select {
+  -webkit-overflow-scrolling: touch;
+  overflow-y: auto;
+}
+.error-message {
+  color: red;
+  font-size: 13px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+.btn-outline-primary:active,
+.btn-outline-primary:focus {
+    background-color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+    color: #fff !important;
+    box-shadow: none;
+}
+
+
+.btn-submitted {
+    background-color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+    color: #fff !important;
+    opacity: 0.9;
+    pointer-events: none;
+}
